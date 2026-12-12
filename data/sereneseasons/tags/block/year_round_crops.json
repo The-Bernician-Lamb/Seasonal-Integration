@@ -104,6 +104,10 @@
     {
       "id": "pamhc2trees:pamacorn",
       "required": false
+    },
+    {
+      "id": "culturaldelights:magic_beans",
+      "required": false
     }
   ]
 }
