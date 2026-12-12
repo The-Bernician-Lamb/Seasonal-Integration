@@ -190,6 +190,14 @@
       "required": false
     },
     {
+      "id": "culturaldelights:lemon_sapling",
+      "required": false
+    },
+    {
+      "id": "culturaldelights:beans",
+      "required": false
+    },
+    {
       "id": "enchanted:alder_sapling",
       "required": false
     },
