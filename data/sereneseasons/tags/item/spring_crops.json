@@ -416,6 +416,10 @@
     {
       "id": "windswept:wild_berries",
       "required": false
+    },
+    {
+      "id": "culturaldelights:beans",
+      "required": false
     }
   ]
 }
