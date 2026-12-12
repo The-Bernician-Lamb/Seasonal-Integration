@@ -170,6 +170,14 @@
       "required": false
     },
     {
+      "id": "culturaldelights:beans",
+      "required": false
+    },
+    {
+      "id": "culturaldelights:budding_beans",
+      "required": false
+    },
+    {
       "id": "enchanted:alder_sapling",
       "required": false
     },
