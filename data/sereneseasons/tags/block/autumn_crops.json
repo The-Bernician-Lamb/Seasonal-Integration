@@ -404,6 +404,14 @@
     {
       "id": "windswept:chestnut_sapling",
       "required": false
+    },
+    {
+      "id": "culturaldelights:beans",
+      "required": false
+    },
+    {
+      "id": "culturaldelights:budding_beans",
+      "required": false
     }
   ]
 }
