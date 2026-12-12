@@ -364,6 +364,10 @@
     {
       "id": "windswept:chestnuts",
       "required": false
+    },
+    {
+      "id": "culturaldelights:beans",
+      "required": false
     }
   ]
 }
