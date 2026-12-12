@@ -92,6 +92,10 @@
     {
       "id": "pamhc2trees:acorn_sapling",
       "required": false
+    },
+    {
+      "id": "culturaldelights:magic_beans",
+      "required": false
     }
   ]
 }
