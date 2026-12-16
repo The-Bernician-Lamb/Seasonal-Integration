@@ -412,6 +412,10 @@
     {
       "id": "culturaldelights:budding_beans",
       "required": false
+    },
+    {
+      "id": "minecraft:poplar_sapling",
+      "required": false
     }
   ]
 }
