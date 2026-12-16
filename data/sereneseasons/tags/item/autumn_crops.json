@@ -368,6 +368,10 @@
     {
       "id": "culturaldelights:beans",
       "required": false
+    },
+    {
+      "id": "minecraft:poplar_sapling",
+      "required": false
     }
   ]
 }
